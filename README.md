@@ -31,7 +31,7 @@
 ## 📂 Proyectos destacados
 
 - 💼 [UdelaConecta](https://github.com/NadineCeleste/UdelaConecta) – Bolsa de trabajo IT para la Universidad de la Ciudad de Buenos Aires.
-- 🧭 [HunTech](https://github.com/NadineCeleste/huntech_frontend) – Bolsa de trabajo del IFTS N°11 [Backend](https://github.com/monick96/BACKEND-HUNTECH)
+- 🧭 [HunTech](https://github.com/NadineCeleste/huntech_frontend) – Bolsa de trabajo del IFTS N°11 
 - 📱 [Habitus](https://github.com/jlarata/habitus) – App mobile de hábitos saludables
 - 🏠 [Prop2](https://github.com/eliann313/Prop2) – Plataforma inmobiliaria.
 
